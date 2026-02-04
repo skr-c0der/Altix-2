@@ -5,32 +5,32 @@ import { motion } from "framer-motion";
 const services = [
     {
         id: "01",
-        title: "Scaling & Growth",
-        description: "Architecting systems that handle millions of requests. We build for the day after tomorrow.",
+        title: "App & Website",
+        description: "Performance-obsessed engineering. Native mobile apps and high-conversion web platforms.",
         color: "bg-[#111]"
     },
     {
         id: "02",
-        title: "Go-To-Market Strategy",
-        description: "Technical roadmaps aligned with business goals. We validate, iterate, and launch fast.",
+        title: "AI & Automation",
+        description: "Integrating intelligent agents and automated workflows to operationalize efficiency.",
         color: "bg-[#1A1A1A]"
     },
     {
         id: "03",
-        title: "AI & Automation",
-        description: "Integrating intelligent agents and automated workflows to operationalize efficiency.",
+        title: "Go-To-Market Strategy",
+        description: "Technical roadmaps aligned with business goals. We validate, iterate, and launch fast.",
         color: "bg-[#111]"
     },
     {
         id: "04",
-        title: "App & Website",
-        description: "Performance-obsessed engineering. Native mobile apps and high-conversion web platforms.",
+        title: "UI/UX Design",
+        description: "Human-centric interfaces. We design for clarity, conversion, and emotional impact.",
         color: "bg-[#1A1A1A]"
     },
     {
         id: "05",
-        title: "UI/UX Design",
-        description: "Human-centric interfaces. We design for clarity, conversion, and emotional impact.",
+        title: "Scaling & Growth",
+        description: "Architecting systems that handle millions of requests. We build for the day after tomorrow.",
         color: "bg-[#111]"
     },
     {

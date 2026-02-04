@@ -115,11 +115,11 @@ export function ChatShowcase() {
                                     Start Your Project
                                 </Button>
                             </Link>
-                            <Link href="/careers">
+                            {/* <Link href="/careers">
                                 <Button variant="outline" size="lg" className="rounded-full px-8 border-gray-700 hover:bg-white/5">
                                     Are You Hiring?
                                 </Button>
-                            </Link>
+                            </Link> */}
                         </motion.div>
                     </div>
 
@@ -173,8 +173,8 @@ export function ChatShowcase() {
                                             >
                                                 <div
                                                     className={`max-w-[85%] p-3 px-4 rounded-2xl text-sm leading-relaxed ${msg.sender === "codeit"
-                                                            ? "bg-primary text-black rounded-br-none font-medium"
-                                                            : "bg-[#1E1E1E] text-gray-200 rounded-bl-none border border-white/5"
+                                                        ? "bg-primary text-black rounded-br-none font-medium"
+                                                        : "bg-[#1E1E1E] text-gray-200 rounded-bl-none border border-white/5"
                                                         }`}
                                                 >
                                                     {msg.text}

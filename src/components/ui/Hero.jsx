@@ -32,7 +32,7 @@ export const Hero = () => {
                         </span>
                     </h1>
                     <p className="text-xl text-gray-400 mb-8 max-w-lg leading-relaxed">
-                        We craft premium websites, mobile apps, and GTM strategies.
+                        We craft premium websites, mobile apps, and GTM strategies to launch & scale your Product
                         Elevate your brand with Altix Codeit's world-class engineering.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4">

@@ -26,6 +26,7 @@ const footerLinks = [
         links: [
             { name: "Web Development", href: "/services#web" },
             { name: "App Development", href: "/services#app" },
+            { name: "Social Media", href: "/social-media" },
             { name: "GTM Strategy", href: "/services#gtm" },
             { name: "Consulting", href: "/services#consulting" },
         ],

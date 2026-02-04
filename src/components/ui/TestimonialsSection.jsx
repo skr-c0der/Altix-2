@@ -20,7 +20,7 @@ const clients = [
         color: "bg-green-500",
     },
     {
-        category: "Healthcare",
+        category: "E-commerce",
         name: "Biogetica",
         testimonial: "A complex e-commerce platform handled with ease. The team understood our holistic vision perfectly.",
         logoImage: "/Biogetica.png",
@@ -49,7 +49,7 @@ const clients = [
         color: "bg-red-500",
     },
     {
-        category: "Services",
+        category: "Travel & Tourism",
         name: "Hidden Lanes",
         testimonial: "We needed a unique travel platform and they delivered. Great communication throughout the project.",
         logoImage: "/Hidden Lane.png",

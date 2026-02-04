@@ -6,7 +6,7 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { ScrollShowcase } from "@/components/ui/ScrollShowcase";
 import { FadeUp, StaggerContainer, StaggerItem } from "@/components/ui/ScrollAnimations";
-import { AntigravitySection } from "@/components/antigravity/AntigravitySection";
+
 import { ChatShowcase } from "@/components/ui/ChatShowcase";
 import { WhatsAppCTA } from "@/components/ui/WhatsAppCTA";
 import { PromoBanner } from "@/components/ui/PromoBanner";
@@ -14,6 +14,7 @@ import { BookingCTA } from "@/components/ui/BookingCTA";
 import { ExpertiseSection } from "@/components/ui/ExpertiseSection";
 import { ClientsSection } from "@/components/ui/ClientsSection";
 import { TestimonialsSection } from "@/components/ui/TestimonialsSection";
+import { ShowcaseSection } from "@/components/ui/ShowcaseSection";
 
 export default function Home() {
   return (
@@ -26,8 +27,10 @@ export default function Home() {
         {/* Clients Section */}
         <ClientsSection />
 
-        {/* Antigravity Robot Section */}
-        <AntigravitySection />
+        {/* 3D Showcase Section */}
+        <ShowcaseSection />
+
+
 
         {/* Scroll Showcase */}
         <ScrollShowcase />
